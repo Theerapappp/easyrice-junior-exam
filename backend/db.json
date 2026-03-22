@@ -1,0 +1,84 @@
+{
+  "history": [
+    {
+      "id": "94b509fa-7904-49e5-ac6d-d16b58c933c4",
+      "name": "test",
+      "standardId": "std_001",
+      "standardName": "มาตรฐานข้าวหอมมะลิ",
+      "note": "test",
+      "price": 10000,
+      "samplingPoint": [
+        "Front End",
+        "Other"
+      ],
+      "samplingDateTime": "01/03/2026 09:10:00",
+      "totalSample": 50,
+      "composition": [
+        {
+          "name": "ข้าวเต็มเมล็ด",
+          "lengthRange": "≥7 - ≤10",
+          "actualPercent": 80.34,
+          "actualWeight": 0.67
+        },
+        {
+          "name": "ข้าวหักใหญ่",
+          "lengthRange": "≥5 - <6.9",
+          "actualPercent": 12.06,
+          "actualWeight": 0.1
+        },
+        {
+          "name": "ข้าวหักทั่วไป",
+          "lengthRange": "≥0 - <4.9",
+          "actualPercent": 7.6,
+          "actualWeight": 0.06
+        }
+      ],
+      "defect": [
+        {
+          "key": "yellow",
+          "name": "ข้าวเหลือง",
+          "actualPercent": 2.41,
+          "actualWeight": 0.02
+        },
+        {
+          "key": "chalky",
+          "name": "ข้าวท้องไข่",
+          "actualPercent": 2.41,
+          "actualWeight": 0.02
+        },
+        {
+          "key": "paddy",
+          "name": "ข้าวเปลือก",
+          "actualPercent": 2.77,
+          "actualWeight": 0.02
+        },
+        {
+          "key": "red",
+          "name": "ข้าวแดง",
+          "actualPercent": 0.48,
+          "actualWeight": 0
+        },
+        {
+          "key": "damage",
+          "name": "ข้าวเสีย",
+          "actualPercent": 0.24,
+          "actualWeight": 0
+        },
+        {
+          "key": "glutinous",
+          "name": "ข้าวเหนียว",
+          "actualPercent": 2.29,
+          "actualWeight": 0.02
+        },
+        {
+          "key": "total",
+          "name": "ข้าวปลอมปนทั้งหมด",
+          "actualPercent": 10.62,
+          "actualWeight": 0.09
+        }
+      ],
+      "createdAt": "2026-03-21T02:11:00.701Z",
+      "updatedAt": "2026-03-21T02:11:00.701Z"
+    }
+  ]
+}

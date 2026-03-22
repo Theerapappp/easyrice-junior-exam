@@ -1,0 +1,63 @@
+{
+  "standards": [
+    {
+      "id": "std_001",
+      "name": "มาตรฐานข้าวหอมมะลิ",
+      "createDate": "2024-01-01",
+      "standardData": [
+        {
+          "key": "wholegrain_long",
+          "name": "ข้าวเต็มเมล็ด",
+          "maxLength": 10,
+          "minLength": 7,
+          "conditionMax": "LE",
+          "conditionMin": "GE",
+          "shape": ["wholegrain"]
+        },
+        {
+          "key": "broken_large",
+          "name": "ข้าวหักใหญ่",
+          "maxLength": 6.9,
+          "minLength": 5,
+          "conditionMax": "LT",
+          "conditionMin": "GE",
+          "shape": ["broken"]
+        },
+        {
+          "key": "broken_general",
+          "name": "ข้าวหักทั่วไป",
+          "maxLength": 4.9,
+          "minLength": 0,
+          "conditionMax": "LT",
+          "conditionMin": "GE",
+          "shape": ["broken"]
+        }
+      ]
+    },
+    {
+      "id": "std_002",
+      "name": "มาตรฐานข้าวขาว 5%",
+      "createDate": "2024-02-01",
+      "standardData": [
+        {
+          "key": "wholegrain_white",
+          "name": "ข้าวเต็มเมล็ด 5%",
+          "maxLength": 8.0,
+          "minLength": 6.0,
+          "conditionMax": "LE",
+          "conditionMin": "GE",
+          "shape": ["wholegrain"]
+        },
+        {
+          "key": "broken_white",
+          "name": "ข้าวหักท่อน",
+          "maxLength": 5.9,
+          "minLength": 0.0,
+          "conditionMax": "LT",
+          "conditionMin": "GE",
+          "shape": ["broken"]
+        }
+      ]
+    }
+  ]
+}
